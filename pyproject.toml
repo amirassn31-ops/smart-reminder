@@ -1,0 +1,17 @@
+[project]
+name = "smart-reminder"
+version = "1.0.0"
+description = "Smart Reminder Pro"
+requires-python = ">=3.10"
+dependencies = [
+    "flet==0.28.3",   # غيّر الرقم ليطابق: pip show flet على جهازك
+]
+
+[tool.flet]
+org = "com.smartreminder"
+product = "Smart Reminder"
+company = "Smart Reminder"
+copyright = "Smart Reminder"
+
+[tool.flet.app]
+path = "."
